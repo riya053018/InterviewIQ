@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build & coverage outputs
+dist/
+frontend/dist/
+build/
+coverage/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Uploaded candidate resumes, temporary audio, and private reports
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/uploads/tmp_audio/
+*.pdf
+
+# Local database dumps & backups
+*.dump
+*.sql.gz
+database/*.bak
+database/*backup*.sql
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
